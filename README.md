@@ -1,20 +1,32 @@
-### Hi there, I'm Caelum (@ZeroXenith) 👋
+# Caelum · ZeroXenith
 
-I build lightweight, zero-bloat developer CLIs, **AI agent & MCP tooling**, and **local-first security & network diagnostics** in Python and TypeScript.
+**Developer tools for AI agents and local-first workflows.**
 
-#### Focus Areas
-- **AI Agents & MCP Servers**: Stdlib-first Model Context Protocol (MCP) bridges, structured JSON extraction, and streaming LLM clients.
-- **Local-First Knowledge Security**: Secret scanning, config sanitization, and safe Git automation for Markdown/Obsidian vaults.
-- **Network Route Benchmarking**: Reproducible direct vs. proxy latency, jitter, and multi-stream throughput diagnostics.
+I build tools for syncing agent configurations, working with model APIs, and measuring what happens on a network route. Start with the projects below.
 
-#### Featured Open-Source Projects
+> 我做 AI Agent 工具和本地优先的开发者工具，关注配置的可回滚、操作的可检查，以及结果的可复现。
 
-| Project | Description | CI |
-| --- | --- | --- |
-| [**agentsync-studio**](https://github.com/ZeroXenith/agentsync-studio) | Local-first Web UI & CLI hub to inspect, diff, safely sync, and rollback MCP servers, rules, and skills across Claude Code, Codex, Cursor, Windsurf, and Antigravity. | [![CI](https://github.com/ZeroXenith/agentsync-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/ZeroXenith/agentsync-studio/actions/workflows/ci.yml) |
-| [**grok-mcp-toolkit**](https://github.com/ZeroXenith/grok-mcp-toolkit) | Lightweight xAI Grok API CLI & stdio MCP server with SSE streaming, structured JSON output, and token cost tracking. | [![CI](https://github.com/ZeroXenith/grok-mcp-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/ZeroXenith/grok-mcp-toolkit/actions/workflows/ci.yml) |
-| [**vault-guard-sync**](https://github.com/ZeroXenith/vault-guard-sync) | Zero-dependency secret leak scanner, config sanitizer, and safe Git sync CLI for Obsidian & Markdown knowledge vaults. | [![CI](https://github.com/ZeroXenith/vault-guard-sync/actions/workflows/ci.yml/badge.svg)](https://github.com/ZeroXenith/vault-guard-sync/actions/workflows/ci.yml) |
-| [**netroute-bench**](https://github.com/ZeroXenith/netroute-bench) | Cross-platform CLI for benchmarking direct and multi-proxy routes (TCP latency, jitter, HTTP TTFB, multi-stream Mbps). | [![CI](https://github.com/ZeroXenith/netroute-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/ZeroXenith/netroute-bench/actions/workflows/ci.yml) |
+## Featured project
 
-#### Core Stack
-`Python` · `TypeScript` · `Node.js` · `Model Context Protocol (MCP)` · `Linux` · `GitHub Actions`
+### [AgentSync Studio](https://github.com/ZeroXenith/agentsync-studio)
+
+A local web UI and CLI for managing MCP servers, rules, and skills across coding assistants. **Inspect → diff → sync → roll back.** Start here if you use more than one coding assistant and want to see what will change before syncing.
+
+[Project guide](https://github.com/ZeroXenith/agentsync-studio#readme) · [CI runs](https://github.com/ZeroXenith/agentsync-studio/actions)
+
+## More projects
+
+| If you want to… | Start here |
+| --- | --- |
+| Call Grok from a CLI or MCP client, stream responses, or track token costs | [grok-mcp-toolkit](https://github.com/ZeroXenith/grok-mcp-toolkit#readme) |
+| Check an Obsidian or Markdown vault for secrets before syncing it with Git | [vault-guard-sync](https://github.com/ZeroXenith/vault-guard-sync#readme) |
+| Compare direct and proxied routes with latency, jitter, and throughput measurements | [netroute-bench](https://github.com/ZeroXenith/netroute-bench#readme) |
+
+<!-- Portfolio maintenance: Keep one featured project and a short project list.
+For a new project, link the README and put a reproducible quickstart,
+one real example, and the test or benchmark command in the project itself.
+Promote a project here once readers can run or inspect it. -->
+
+## Tools I work with
+
+Python · TypeScript · Node.js · MCP · Linux · GitHub Actions
