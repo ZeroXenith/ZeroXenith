@@ -1,4 +1,4 @@
-# 月亮潮汐 · ZeroXenith
+# moontide · ZeroXenith
 
 **Developer tools for AI agents, local data, and network diagnostics.**
 
