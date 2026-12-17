@@ -1,10 +1,10 @@
 # 月亮潮汐 · ZeroXenith
 
-**Developer tools for AI agents and local-first workflows.**
+**Developer tools for AI agents, local data, and network diagnostics.**
 
-I build tools for syncing agent configurations, working with model APIs, and measuring what happens on a network route. Start with the projects below.
+I build tools that make developer workflows easier to inspect and reproduce. Preview an agent configuration change before syncing it. Scan a local vault before pushing it. Measure a network route instead of guessing.
 
-> 我做 AI Agent 工具和本地优先的开发者工具，关注配置的可回滚、操作的可检查，以及结果的可复现。
+> 改动先看差异，配置留有退路，性能用实测说话。
 
 ## Featured project
 
