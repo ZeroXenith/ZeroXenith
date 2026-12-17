@@ -1,32 +1,35 @@
-# moontide · ZeroXenith
+<h1 align="center">moontide</h1>
 
-**Developer tools for AI agents, local data, and network diagnostics.**
+<p align="center"><strong>AI agents · Local-first tools · Network diagnostics</strong></p>
 
-I build tools that make developer workflows easier to inspect and reproduce. Preview an agent configuration change before syncing it. Scan a local vault before pushing it. Measure a network route instead of guessing.
+<p align="center">Tools for the parts of engineering you can’t afford to guess at.</p>
 
-> 改动先看差异，配置留有退路，性能用实测说话。
+<p align="center"><sub>改动先看差异，配置留有退路，性能用实测说话。</sub></p>
 
-## Featured project
+---
 
-### [AgentSync Studio](https://github.com/ZeroXenith/agentsync-studio)
+## Flagship · AgentSync Studio
 
-A local web UI and CLI for managing MCP servers, rules, and skills across coding assistants. **Inspect → diff → sync → roll back.** Start here if you use more than one coding assistant and want to see what will change before syncing.
+**See what will change before you sync it.**
 
-[Project guide](https://github.com/ZeroXenith/agentsync-studio#readme) · [CI runs](https://github.com/ZeroXenith/agentsync-studio/actions)
+A local web UI and CLI for managing MCP servers, rules, and skills across coding assistants. Inspect configurations, compare differences, sync what you need, and roll back when a change doesn’t work.
 
-## More projects
+```text
+INSPECT  →  DIFF  →  SYNC
+              ↑      │
+              └──────┘  ROLLBACK WHEN NEEDED
+```
 
-| If you want to… | Start here |
+[Explore the project](https://github.com/ZeroXenith/agentsync-studio#readme) · [View CI runs](https://github.com/ZeroXenith/agentsync-studio/actions)
+
+## Other builds
+
+| Project | What it makes visible |
 | --- | --- |
-| Call Grok from a CLI or MCP client, stream responses, or track token costs | [grok-mcp-toolkit](https://github.com/ZeroXenith/grok-mcp-toolkit#readme) |
-| Check an Obsidian or Markdown vault for secrets before syncing it with Git | [vault-guard-sync](https://github.com/ZeroXenith/vault-guard-sync#readme) |
-| Compare direct and proxied routes with latency, jitter, and throughput measurements | [netroute-bench](https://github.com/ZeroXenith/netroute-bench#readme) |
+| [**grok-mcp-toolkit**](https://github.com/ZeroXenith/grok-mcp-toolkit#readme) | Model responses as they stream, structured output, and token costs from a CLI or MCP client. |
+| [**vault-guard-sync**](https://github.com/ZeroXenith/vault-guard-sync#readme) | Secrets and unsafe configuration in an Obsidian or Markdown vault before a Git sync. |
+| [**netroute-bench**](https://github.com/ZeroXenith/netroute-bench#readme) | How direct and proxied routes compare on latency, jitter, and throughput. |
 
-<!-- Portfolio maintenance: Keep one featured project and a short project list.
-For a new project, link the README and put a reproducible quickstart,
-one real example, and the test or benchmark command in the project itself.
-Promote a project here once readers can run or inspect it. -->
+**Toolchain** · Python · TypeScript · Node.js · MCP · Linux · GitHub Actions
 
-## Tools I work with
-
-Python · TypeScript · Node.js · MCP · Linux · GitHub Actions
+<!-- Keep the flagship and links to reproducible examples current as new projects ship. -->
